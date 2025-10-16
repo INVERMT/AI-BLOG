@@ -1,0 +1,1 @@
+# Contenido del script generate_post.py
